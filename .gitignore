@@ -1,0 +1,11 @@
+build/
+dist/
+release/
+Sdk/
+Data/
+sdk.path
+*.log
+*.jks
+*.keystore
+*.apk
+*.zip
